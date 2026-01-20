@@ -39,8 +39,18 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 
 ### 3. Neovimを起動してプラグインをインストール
 
-```vim
+**重要**: 初回起動時は以下の手順でプラグインをインストールする必要があります。
+
+```bash
+# Neovimを起動
+nvim
+
+# プラグインをインストール（Neovim内で実行）
 :PlugInstall
+
+# インストールが完了したらNeovimを再起動
+:q
+nvim
 ```
 
 ### 4. LSPツールをインストール
@@ -48,6 +58,8 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 ```vim
 :MasonInstall ruby-lsp rubocop
 ```
+
+これでRuby開発環境の準備が完了です。
 
 ## 基本操作ガイド
 
